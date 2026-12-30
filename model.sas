@@ -309,7 +309,7 @@ if Predict < 0 then SalePrice=10000;
 keep id SalePrice;
 where id>1460;
 proc glmselect data=trainTest seed=1;
-	class MSZoning Street Alley LotShape LandContour Utilities LotConfig LandSlope 
+	class MSSubClass MSZoning Street Alley LotShape LandContour Utilities LotConfig LandSlope 
 		Neighborhood Condition1 Condition2 BldgType HouseStyle RoofStyle RoofMatl 
 		Exterior1st Exterior2nd MasVnrType ExterQual ExterCond Foundation BsmtQual 
 		BsmtCond BsmtExposure BsmtFinType1 BsmtFinType2 Heating HeatingQC CentralAir 
